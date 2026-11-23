@@ -1,0 +1,14 @@
+# ===== ビルド出力ディレクトリ =====
+build/
+out/
+Debug/
+Release/
+
+# ===== VSCode =====
+.vscode/*
+
+
+# ===== examples =====
+# draw.io temporary files
+*.drawio.dtmp
+*.drawio.bkp
